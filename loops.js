@@ -24,22 +24,27 @@ for (let i = 0; i < 20; i++) {
 }
 for (let i = 0; i <= 20; i++) {
     if(i==5){
-    console.log("5 detected")
+    // console.log("5 detected")
     continue;
     }
     const element = i;
-    console.log(i)
+    // console.log(i)
     
 }
 for (let i = 0; i <= 10; i++) {
     const element = i;
-    console.log(`table of :${i}`)
+    // console.log(`table of :${i}`)
     for (let j = 0; j <= 10; j++) {
         const element = j;
-        console.log(i +  "*" + j + "=" +  i*j )
+        // console.log(i +  "*" + j + "=" +  i*j )
          
     }
     
 }
 
-// comment
+// do while loop
+let b = 0
+do {
+    console.log(`print b ${b}`)
+    b++;
+} while (b<=10);
